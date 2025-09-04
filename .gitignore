@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vícios Comportamentais</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Vícios Comportamentais</h1>
+  </header>
+  <main>
+    <!-- Todo o conteúdo conforme seu código no CodePen -->
+    <!-- Inclua seções, listas, tabela, bloco de citação, alerta, etc. -->
+  </main>
+  <footer>
+    <p><strong>Referências:</strong></p>
+    <ul>
+      <li>Organização Mundial da Saúde (OMS)</li>
+      <li>Associação Brasileira de Psicologia</li>
+      <li>Instituto de Psiquiatria do HC-FMUSP</li>
+      <li>Dados fictícios e adaptados para fins educacionais</li>
+    </ul>
+  </footer>
+</body>
+</html>
